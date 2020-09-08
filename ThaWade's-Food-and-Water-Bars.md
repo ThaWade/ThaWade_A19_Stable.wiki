@@ -1,4 +1,4 @@
-Leaves them in the original location but increases the height and adds numbers, a percentage not the actual value to them.  
+Leaves them in the original location but increases the height and adds players current amounts.  
   *Compatible with TW_60slotbackpack modlet.*  
   **_!! Changes UI !!_**  
 ![TW_FoodWaterBars](https://user-images.githubusercontent.com/5678924/92417598-ff2bb480-f130-11ea-8d9d-19f3ce9b9b8f.png)  
