@@ -1,0 +1,1 @@
+Found a bug? Create an [issue](https://github.com/ThaWade/ThaWade_A19_Stable/issues)
