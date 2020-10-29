@@ -1,6 +1,6 @@
 Welcome to the ThaWade's Stable A19 Modlets Wiki  
 
-With my modlets I aim to take out some of the grind.  
+With my modlets I aim to take out some of the grind and waiting around for items to craft.  
 [Tools](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_Tools) to harvest more, faster.  
 Reduced crafting and smelting time for the [forge](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_ForgeUpgrades).  
 Reduced crafting time for the [workbench](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_WorkbenchUpgrades).  
