@@ -6,7 +6,7 @@
 [TW Forge Upgrades](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_ForgeUpgrades) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-Forge-Upgrades)  
 [TW Food and Water Bars](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_FoodWaterBars) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-Food-and-Water-Bars)  
 [TW Increase StackSize](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_IncreaseStackSize) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-Increase-Stacksize)  
-[TW QoL](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_QoL) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/TW-QoL)
+[TW QoL](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_QoL) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/TW-QoL)  
 [TW Target Bar](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_TargetBar) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-Target-Bar)  
 [TW Tier Six Crafting](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_TierSixCrafting) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-Tier-Six-Crafting)  
 [TW Tools](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_Tools) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-Tools)  
