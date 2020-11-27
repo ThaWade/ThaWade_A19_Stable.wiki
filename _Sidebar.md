@@ -1,0 +1,3 @@
+[Super Noob Frame](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/superNoobFrame) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/Super-Noob-Frame)  
+[10 Slot Crafting Queue](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_10SlotCraftingQueue) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-10-Slot-Crafting-Queue)  
+[60 Slot Backpack](https://github.com/ThaWade/ThaWade_A19_Stable/tree/master/TW_60SlotBP) -- [Wiki](https://github.com/ThaWade/ThaWade_A19_Stable/wiki/ThaWade's-60-Slot-Backpack)
