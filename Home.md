@@ -13,5 +13,5 @@ Hosting a multiplayer/singleplayer game? Only the host needs to install the modl
 
 ### List of known modlets/mods not compatible with any of mine that contain **_!! Changes UI !!_**  
 1. [SMXHud](https://community.7daystodie.com/topic/14615-smxhud-alpha19/)
-1. Any modlet/mod that changes the vanilla names of ui elements.
+2. Any modlet/mod that changes the vanilla names of ui elements.
 
