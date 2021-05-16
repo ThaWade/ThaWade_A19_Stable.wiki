@@ -1,6 +1,7 @@
 Traders are always open.  
 Bedroll now heals you while standing on it.  
 Underground Iron(terrOreIron) deposits drop resourceIronFragment instead of resourceScrapIron.  
+Undamaged cars and tires with rims now have a chance to drop Wheels(vehicleWheels).  
 Misc. Recipes:
 Recipe | Ingredient 1 | Ingredient 2 | Ingredient 3 | Craft Area
 ------ | ------------ | ------------ | ------------ | ----------
